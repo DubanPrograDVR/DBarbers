@@ -1,10 +1,19 @@
-import { useState } from "react";
+import { AuthProvider, ToastProvider } from "./contexts";
+import { ToastContainer } from "./components/ui";
+import { AppRouter } from "./router";
 
+/**
+ * Componente principal de la aplicación
+ * Composition Pattern: Compone los providers y el router
+ */
 function App() {
   return (
-    <>
-      <h1>Hola Mundo</h1>
-    </>
+    <AuthProvider>
+      <ToastProvider>
+        <AppRouter />
+        <ToastContainer />
+      </ToastProvider>
+    </AuthProvider>
   );
 }
 
