@@ -25,7 +25,11 @@ const sizeStyles = {
 export function Spinner({ size = "md", className }: SpinnerProps) {
   return (
     <Loader2
-      className={cn("animate-spin text-amber-600", sizeStyles[size], className)}
+      className={cn(
+        "animate-spin text-barber-red",
+        sizeStyles[size],
+        className,
+      )}
       aria-label="Cargando"
     />
   );
@@ -42,7 +46,7 @@ export function LoadingScreen({
   return (
     <div className="flex flex-col items-center justify-center min-h-[200px] gap-3">
       <Spinner size="lg" />
-      <p className="text-zinc-500">{message}</p>
+      <p className="text-silver">{message}</p>
     </div>
   );
 }
