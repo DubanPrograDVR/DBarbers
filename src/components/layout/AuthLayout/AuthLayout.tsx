@@ -1,5 +1,7 @@
 import { Outlet } from "react-router-dom";
-import { Scissors } from "lucide-react";
+
+// Logo
+const logoUrl = "/Logo_B.png";
 
 /**
  * Layout para páginas de autenticación (Login, Registro)
@@ -7,17 +9,19 @@ import { Scissors } from "lucide-react";
  */
 export function AuthLayout() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-zinc-900 to-zinc-800 flex">
+    <div className="min-h-screen bg-black flex">
       {/* Left side - Branding */}
-      <div className="hidden lg:flex lg:w-1/2 flex-col justify-center items-center p-12">
+      <div className="hidden lg:flex lg:w-1/2 flex-col justify-center items-center p-12 bg-gradient-to-br from-zinc-950 to-black">
         <div className="max-w-md text-center">
           {/* Logo */}
-          <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-600 flex items-center justify-center mx-auto mb-8">
-            <Scissors className="w-10 h-10 text-white" />
-          </div>
+          <img
+            src={logoUrl}
+            alt="DB Barbers Pro"
+            className="w-64 h-auto mx-auto mb-8"
+          />
 
-          <h1 className="text-4xl font-bold text-white mb-4">BarberPro</h1>
-          <p className="text-xl text-zinc-400">
+          <h1 className="text-4xl font-bold text-white mb-4">DB Barbers Pro</h1>
+          <p className="text-xl text-silver">
             La herramienta perfecta para gestionar tus clientes y su historial
             de cortes
           </p>
@@ -31,8 +35,8 @@ export function AuthLayout() {
             ].map((feature, index) => (
               <div
                 key={index}
-                className="flex items-center gap-3 text-zinc-300">
-                <div className="w-2 h-2 rounded-full bg-amber-500" />
+                className="flex items-center gap-3 text-silver-light">
+                <div className="w-2 h-2 rounded-full bg-barber-red" />
                 {feature}
               </div>
             ))}
@@ -41,13 +45,11 @@ export function AuthLayout() {
       </div>
 
       {/* Right side - Form */}
-      <div className="flex-1 flex items-center justify-center p-6">
+      <div className="flex-1 flex items-center justify-center p-6 bg-zinc-950">
         <div className="w-full max-w-md">
           {/* Mobile logo */}
           <div className="lg:hidden flex justify-center mb-8">
-            <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600 flex items-center justify-center">
-              <Scissors className="w-8 h-8 text-white" />
-            </div>
+            <img src={logoUrl} alt="DB Barbers Pro" className="w-40 h-auto" />
           </div>
 
           {/* Auth form outlet */}

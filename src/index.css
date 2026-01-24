@@ -1,8 +1,28 @@
 @import "tailwindcss";
 
 /* ============================================
-   Estilos globales - BarberPro
+   Estilos globales - DB Barbers Pro
+   Paleta de colores premium
    ============================================ */
+
+/* Variables de colores personalizados */
+@theme {
+  /* Rojo Barber Clásico */
+  --color-barber-red: #c1121f;
+  --color-barber-red-dark: #b11226;
+
+  /* Azul Barber */
+  --color-barber-blue: #1f3c88;
+
+  /* Plateados/Grises Metálicos */
+  --color-silver-light: #d9d9d9;
+  --color-silver: #b0b0b0;
+  --color-silver-dark: #8a8a8a;
+
+  /* Blancos */
+  --color-white-pure: #ffffff;
+  --color-white-silver: #f2f2f2;
+}
 
 /* Fuente base */
 @layer base {
@@ -17,7 +37,7 @@
   }
 
   body {
-    @apply bg-zinc-50 text-zinc-900 antialiased;
+    @apply bg-black text-white antialiased;
   }
 
   /* Scrollbar personalizado */

@@ -80,14 +80,14 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
             id={inputId}
             className={cn(
               // Estilos base
-              "w-full rounded-lg border bg-white",
+              "w-full rounded-lg border bg-zinc-900 text-white",
               "transition-all duration-200",
-              "placeholder:text-zinc-400",
+              "placeholder:text-silver-dark",
               "focus:outline-none focus:ring-2 focus:ring-offset-0",
               // Estado normal vs error
               error
                 ? "border-red-500 focus:border-red-500 focus:ring-red-200"
-                : "border-zinc-300 focus:border-amber-500 focus:ring-amber-200",
+                : "border-silver-dark focus:border-barber-red focus:ring-barber-red/20",
               // Tamaño
               sizeStyles[size],
               // Padding para iconos

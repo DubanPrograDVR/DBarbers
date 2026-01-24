@@ -20,7 +20,7 @@ export function MainLayout({ className }: MainLayoutProps) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   return (
-    <div className={cn("min-h-screen bg-zinc-50", className)}>
+    <div className={cn("min-h-screen bg-zinc-950", className)}>
       {/* Header */}
       <Header onMenuToggle={() => setSidebarOpen(true)} />
 
@@ -29,7 +29,7 @@ export function MainLayout({ className }: MainLayoutProps) {
         <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
 
         {/* Main content */}
-        <main className="flex-1 min-h-[calc(100vh-4rem)]">
+        <main className="flex-1 min-h-[calc(100vh-4rem)] bg-zinc-900">
           <Outlet />
         </main>
       </div>

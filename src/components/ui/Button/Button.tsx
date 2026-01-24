@@ -21,11 +21,12 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  * Fácil de extender con nuevas variantes sin modificar el componente
  */
 const variantStyles: Record<ButtonVariant, string> = {
-  primary: "bg-amber-600 text-white hover:bg-amber-700 focus:ring-amber-500",
+  primary:
+    "bg-barber-red text-white hover:bg-barber-red-dark focus:ring-barber-red",
   secondary: "bg-zinc-800 text-white hover:bg-zinc-700 focus:ring-zinc-500",
   outline:
-    "border-2 border-amber-600 text-amber-600 hover:bg-amber-50 focus:ring-amber-500",
-  ghost: "text-zinc-600 hover:bg-zinc-100 focus:ring-zinc-500",
+    "border-2 border-barber-red text-barber-red hover:bg-barber-red/10 focus:ring-barber-red",
+  ghost: "text-silver hover:bg-zinc-800 focus:ring-zinc-500",
   danger: "bg-red-600 text-white hover:bg-red-700 focus:ring-red-500",
 };
 
